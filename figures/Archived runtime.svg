@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="504" height="260" preserveAspectRatio="xMinYMin meet" viewBox="0 0 504 260" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="504" height="260"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-260)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 120,36 L 120,220 Z" style="stroke: rgb(80%,85%,84%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="111.0" y="19" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,38) scale(1,-1)">0.01</text>
+			<path d="M 184,36 L 184,220 Z" style="stroke: rgb(80%,85%,84%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="175.0" y="19" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,38) scale(1,-1)">0.1</text>
+			<path d="M 248,36 L 248,220 Z" style="stroke: rgb(80%,85%,84%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="239.0" y="19" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,38) scale(1,-1)">1</text>
+			<path d="M 312,36 L 312,220 Z" style="stroke: rgb(80%,85%,84%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="303.0" y="19" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,38) scale(1,-1)">10</text>
+			<path d="M 376,36 L 376,220 Z" style="stroke: rgb(80%,85%,84%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="367.0" y="19" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,38) scale(1,-1)">100</text>
+			<path d="M 440,36 L 440,220 Z" style="stroke: rgb(80%,85%,84%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="431.0" y="19" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,38) scale(1,-1)">1000</text>
+			<text x="0" y="185" style="font-family: Book; font-size: 10px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,370) scale(1,-1)">NumPy</text>
+			<rect x="120" y="183" width="18.85994395388437" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,24%,27%); fill-rule: evenodd;"/>
+			<text x="144.85994395388437" y="185" style="font-family: Book; font-size: 9px;fill: rgb(9%,24%,27%); stroke:none;" transform="translate(0,370) scale(1,-1)">0.01971</text>
+			<text x="0" y="130" style="font-family: Book; font-size: 10px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,260) scale(1,-1)">Persistent WASM</text>
+			<rect x="120" y="128" width="166.80581581252574" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,36%,7%); fill-rule: evenodd;"/>
+			<text x="292.80581581252574" y="130" style="font-family: Book; font-size: 9px;fill: rgb(60%,36%,7%); stroke:none;" transform="translate(0,260) scale(1,-1)">4.0396</text>
+			<text x="0" y="75" style="font-family: Book; font-size: 10px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,150) scale(1,-1)">One-shot WASM</text>
+			<rect x="120" y="73" width="269.2325150121577" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,39%,41%); fill-rule: evenodd;"/>
+			<text x="395.2325150121577" y="75" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,150) scale(1,-1)">160.97</text>
+			<text x="120" y="2" style="font-family: Book; font-size: 8.5px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,4) scale(1,-1)">Milliseconds per call; logarithmic axis; 1,024-neuron LIF workload</text>
+		</g>
+	</g>
+</svg>

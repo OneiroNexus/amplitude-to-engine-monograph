@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="504" height="440" preserveAspectRatio="xMinYMin meet" viewBox="0 0 504 440" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="504" height="440"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-440)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="365" width="325" height="57" rx="3" ry="3" style="stroke: rgb(9%,24%,27%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,95%,94%); fill-rule: evenodd;"/>
+			<text x="10" y="404" style="font-family: Bold; font-size: 10.4px;fill: rgb(9%,24%,27%); stroke:none;" transform="translate(0,808) scale(1,-1)">Scientific calculation</text>
+			<text x="10" y="389" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,778) scale(1,-1)">Declared theory, input states, ordering and numerical checks</text>
+			<rect x="0" y="285" width="325" height="57" rx="3" ry="3" style="stroke: rgb(9%,24%,27%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,95%,94%); fill-rule: evenodd;"/>
+			<text x="10" y="324" style="font-family: Bold; font-size: 10.4px;fill: rgb(9%,24%,27%); stroke:none;" transform="translate(0,648) scale(1,-1)">Feature and graph transformation</text>
+			<text x="10" y="309" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,618) scale(1,-1)">Optional hybrid graph/spiking/circuit reference on classical</text>
+			<text x="10" y="298" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,596) scale(1,-1)">hardware</text>
+			<rect x="0" y="205" width="325" height="57" rx="3" ry="3" style="stroke: rgb(9%,24%,27%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,95%,94%); fill-rule: evenodd;"/>
+			<text x="10" y="244" style="font-family: Bold; font-size: 10.4px;fill: rgb(9%,24%,27%); stroke:none;" transform="translate(0,488) scale(1,-1)">Versioned finite packet</text>
+			<text x="10" y="229" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,458) scale(1,-1)">Values, identity, time meaning and quality flags</text>
+			<rect x="0" y="125" width="325" height="57" rx="3" ry="3" style="stroke: rgb(9%,24%,27%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,95%,94%); fill-rule: evenodd;"/>
+			<text x="10" y="164" style="font-family: Bold; font-size: 10.4px;fill: rgb(9%,24%,27%); stroke:none;" transform="translate(0,328) scale(1,-1)">Authoritative consumer</text>
+			<text x="10" y="149" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,298) scale(1,-1)">Acceptance, ordering, replay and stale-state policy</text>
+			<rect x="0" y="45" width="325" height="57" rx="3" ry="3" style="stroke: rgb(9%,24%,27%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,95%,94%); fill-rule: evenodd;"/>
+			<text x="10" y="84" style="font-family: Bold; font-size: 10.4px;fill: rgb(9%,24%,27%); stroke:none;" transform="translate(0,168) scale(1,-1)">Visible engine presentation</text>
+			<text x="10" y="69" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,138) scale(1,-1)">One actual scene, interaction and measured delivery</text>
+			<path d="M 160,365 L 160,342 Z" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="160 342, 162.3971 346.3879, 157.6029 346.3879" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,36%,7%); fill-rule: evenodd;"/>
+			<path d="M 160,285 L 160,262 Z" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="160 262, 162.3971 266.3879, 157.6029 266.3879" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,36%,7%); fill-rule: evenodd;"/>
+			<path d="M 160,205 L 160,182 Z" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="160 182, 162.3971 186.3879, 157.6029 186.3879" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,36%,7%); fill-rule: evenodd;"/>
+			<path d="M 160,125 L 160,102 Z" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="160 102, 162.3971 106.3879, 157.6029 106.3879" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,36%,7%); fill-rule: evenodd;"/>
+			<text x="350" y="400" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,800) scale(1,-1)">Recurrence research and</text>
+			<text x="350" y="388" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,776) scale(1,-1)">bounded local design</text>
+			<text x="350" y="320" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,640) scale(1,-1)">Small implemented</text>
+			<text x="350" y="308" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,616) scale(1,-1)">reference; no QPU</text>
+			<text x="350" y="240" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,480) scale(1,-1)">Proposed integration</text>
+			<text x="350" y="228" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,456) scale(1,-1)">interface</text>
+			<text x="350" y="160" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,320) scale(1,-1)">Separate deterministic loop</text>
+			<text x="350" y="148" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,296) scale(1,-1)">infrastructure</text>
+			<text x="350" y="80" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,160) scale(1,-1)">Integrated scientific scene</text>
+			<text x="350" y="68" style="font-family: Book; font-size: 9px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,136) scale(1,-1)">not yet demonstrated</text>
+			<text x="0" y="12" style="font-family: Italic; font-size: 9px;fill: rgb(60%,36%,7%); stroke:none;" transform="translate(0,24) scale(1,-1)">Dashed links identify proposed integration, not a measured end-to-end system.</text>
+		</g>
+	</g>
+</svg>

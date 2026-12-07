@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="504" height="310" preserveAspectRatio="xMinYMin meet" viewBox="0 0 504 310" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="504" height="310"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-310)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 52,40 L 470,40 Z" style="stroke: rgb(80%,85%,84%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="5" y="37.0" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,74) scale(1,-1)">1</text>
+			<path d="M 52,79.166667 L 470,79.166667 Z" style="stroke: rgb(80%,85%,84%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="5" y="76.16666666666666" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,152) scale(1,-1)">10</text>
+			<path d="M 52,118.333333 L 470,118.333333 Z" style="stroke: rgb(80%,85%,84%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="5" y="115.33333333333333" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,230) scale(1,-1)">100</text>
+			<path d="M 52,157.5 L 470,157.5 Z" style="stroke: rgb(80%,85%,84%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="5" y="154.5" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,309) scale(1,-1)">1000</text>
+			<path d="M 52,196.666667 L 470,196.666667 Z" style="stroke: rgb(80%,85%,84%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="5" y="193.66666666666666" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,387) scale(1,-1)">10000</text>
+			<path d="M 52,235.833333 L 470,235.833333 Z" style="stroke: rgb(80%,85%,84%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="5" y="232.83333333333334" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,465) scale(1,-1)">100000</text>
+			<path d="M 52,275 L 470,275 Z" style="stroke: rgb(80%,85%,84%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="5" y="272.0" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,544) scale(1,-1)">1000000</text>
+			<text x="49.0" y="23" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,46) scale(1,-1)">2</text>
+			<text x="90.80000000000001" y="23" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,46) scale(1,-1)">3</text>
+			<text x="132.60000000000002" y="23" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,46) scale(1,-1)">4</text>
+			<text x="174.39999999999998" y="23" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,46) scale(1,-1)">5</text>
+			<text x="216.20000000000002" y="23" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,46) scale(1,-1)">6</text>
+			<text x="258.0" y="23" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,46) scale(1,-1)">7</text>
+			<text x="299.79999999999995" y="23" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,46) scale(1,-1)">8</text>
+			<text x="341.59999999999997" y="23" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,46) scale(1,-1)">9</text>
+			<text x="383.40000000000003" y="23" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,46) scale(1,-1)">10</text>
+			<text x="425.2" y="23" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,46) scale(1,-1)">11</text>
+			<text x="467.0" y="23" style="font-family: Book; font-size: 8px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,46) scale(1,-1)">12</text>
+			<polyline points="52 51.79034, 93.8 82.26793, 135.6 106.543, 177.4 128.3315, 219.2 148.8675, 261 168.7019, 302.8 188.1188, 344.6 207.2774, 386.4 226.2724, 428.2 245.1619, 470 263.9828" style="stroke: rgb(9%,24%,27%); stroke-linecap: butt; stroke-width: 1.7; fill: None; fill-rule: evenodd;"/>
+			<polyline points="52 40, 93.8 63.58068, 135.6 79.16667, 177.4 90.95701, 219.2 100.476, 261 108.4707, 302.8 115.3676, 344.6 121.4346, 386.4 126.8515, 428.2 131.7449, 470 136.2077" style="stroke: rgb(60%,36%,7%); stroke-linecap: butt; stroke-width: 1.7; fill: None; fill-rule: evenodd;"/>
+			<text x="255" y="286" style="font-family: Bold; font-size: 9px;fill: rgb(9%,24%,27%); stroke:none;" transform="translate(0,572) scale(1,-1)">Ordered subset pairs</text>
+			<text x="255" y="271" style="font-family: Bold; font-size: 9px;fill: rgb(60%,36%,7%); stroke:none;" transform="translate(0,542) scale(1,-1)">Ordered interval splits</text>
+			<text x="156" y="3" style="font-family: Book; font-size: 8.5px;fill: rgb(32%,39%,41%); stroke:none;" transform="translate(0,6) scale(1,-1)">Input labels n; vertical axis is logarithmic operation count</text>
+		</g>
+	</g>
+</svg>
